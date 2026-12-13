@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0](https://github.com/OxideAV/oxideav-bmp/compare/v0.1.9...v0.2.0) - 2026-12-13
+
+### Other
+
+- Repair rustdoc links and mark literal notation as code
+- API hygiene: #[non_exhaustive] growable types, #[doc(hidden)] internals
+
 ### Added
 
 - `BmpMetadata::new(header_size)` and `DibHeader::new(header_size, width,
