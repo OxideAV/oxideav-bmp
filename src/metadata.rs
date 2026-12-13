@@ -145,8 +145,8 @@ pub enum BmpIccProfileRef<'a> {
     /// whether to treat the BMP as invalid or fall back to a default
     /// colour space.
     Declared {
-        /// Whichever of [`PROFILE_EMBEDDED`](crate::PROFILE_EMBEDDED)
-        /// / [`PROFILE_LINKED`](crate::PROFILE_LINKED) the V5 header
+        /// Whichever of [`PROFILE_EMBEDDED`]
+        /// / [`PROFILE_LINKED`] the V5 header
         /// declared.
         cs_type: u32,
         /// The DIB-relative `bV5ProfileData` offset the V5 header
